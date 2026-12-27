@@ -1,0 +1,18 @@
+World Model Bench
+Copyright 2026 the World Model Bench authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The contribution process, review automation and rubrics are adapted from
+Terminal-Bench (https://github.com/laude-institute/terminal-bench) and
+Terminal-Bench-Science (https://github.com/harbor-framework/terminal-bench-science),
+both licensed under the Apache License, Version 2.0. The workflows and scripts
+here were written for this repository; the design they follow (two-stage
+proposal and pull request intake, static checks, an advisory rubric review,
+parallel domain and technical review followed by a final review, slot-based
+review labels, maintainer-gated execution, the benchmark canary) is theirs.
+
+The model interface and planners come from stable-worldmodel
+(https://github.com/galilai-group/stable-worldmodel), MIT License, which
+tasks install as a pinned dependency. No stable-worldmodel source is included
+in this repository.
