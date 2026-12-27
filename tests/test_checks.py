@@ -1,3 +1,5 @@
+"""Tests for the static checks in ci_checks/, each by mutating a copy of the example task."""
+
 import json
 import shutil
 from pathlib import Path

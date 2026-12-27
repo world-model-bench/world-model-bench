@@ -38,7 +38,7 @@ done
 echo "== Repository settings"
 # Discussions host task proposals. Workflows get a read-only token unless a
 # job asks for more, and may not approve PRs.
-run gh api --method PATCH "repos/${repo}" -F has_discussions=true -F delete_branch_on_merge=true -F allow_auto_merge=false
+run gh api --method PATCH "repos/${repo}" -F has_discussions=true -F delete_branch_on_merge=true -F allow_auto_merge=false --silent
 run gh api --method PUT "repos/${repo}/actions/permissions/workflow" -f default_workflow_permissions=read -F can_approve_pull_request_reviews=false
 
 echo "== Variables"

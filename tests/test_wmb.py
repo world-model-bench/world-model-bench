@@ -1,3 +1,5 @@
+"""Tests for the wmb/ harness package: scoring, seeds, the observation filter, built-in models, model and task loading."""
+
 import numpy as np
 import pytest
 

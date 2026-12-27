@@ -1,3 +1,5 @@
+"""Shared fixtures: import paths for the repo and .github/scripts, and a writable copy of the example task."""
+
 import shutil
 import sys
 from pathlib import Path

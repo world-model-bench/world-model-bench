@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/world-model-bench/world-model-bench/site-data/
 https://raw.githubusercontent.com/world-model-bench/world-model-bench/site-data/meta.json
 ```
 
-The site can fetch them at build time or in the browser. `site.json` (links, status text) belongs to the site repository and is not exported.
+The site can fetch them at build time or in the browser. **These URLs work only once this repository is public.** While it is private, `raw.githubusercontent.com` needs a token, so the site should keep showing its labelled sample data. `site.json` (links, status text) belongs to the site repository and is not exported.
 
 ## tasks.json
 

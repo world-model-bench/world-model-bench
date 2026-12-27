@@ -381,7 +381,7 @@ import commands  # noqa: E402
     "body,expected",
     [
         ("/validate", {"command": "validate", "args": ""}),
-        ("thanks!\n/attack episodes=20", {"command": "attack", "args": "episodes=20"}),
+        ("thanks!\n/review again please", {"command": "review", "args": "again please"}),
         ("> /validate\nquoted only", None),
         ("```\n/validate\n```", None),
         ("run `/validate` when ready", None),
